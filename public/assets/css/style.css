@@ -1,0 +1,233 @@
+/* ========================= */
+/* RESET BÁSICO E FONTE */
+/* ========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f4f8;
+    color: #333;
+}
+
+/* ========================= */
+/* CONTAINER PRINCIPAL */
+/* ========================= */
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+/* ========================= */
+/* LADO ESQUERDO COM BRASÃO */
+/* ========================= */
+.left {
+    flex: 1;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-right: 2px solid #ccc;
+    padding: 20px;
+}
+
+.left img {
+    width: 180px;
+    margin-bottom: 15px;
+}
+
+.cidade {
+    font-size: 20px;
+    color: #c00;
+    font-weight: bold;
+}
+
+/* ========================= */
+/* LADO DIREITO COM FORMULÁRIO */
+/* ========================= */
+.right {
+    flex: 2;
+    background-color: #0077cc;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+.right h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.subtitulo {
+    font-size: 16px;
+    margin-bottom: 30px;
+    text-align: center;
+    max-width: 300px;
+}
+
+/* ========================= */
+/* FORMULÁRIO DE LOGIN */
+/* ========================= */
+form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 300px;
+}
+
+input, select, textarea {
+    padding: 12px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+/* ========================= */
+/* BOTÕES */
+/* ========================= */
+.btn-editar {
+  background-color: #28a745;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn-editar:hover {
+  background-color: #1e7e34;
+}
+
+.btn-editar:hover {
+  background-color: #1e7e34;
+}
+
+button, .btn-voltar {
+    padding: 12px;
+    background-color: #005fa3;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+    text-decoration: none;
+    text-align: center;
+}
+
+button:hover, .btn-voltar:hover {
+    background-color: #004080;
+}
+
+/* ========================= */
+/* CAIXA DE FORMULÁRIO GERAL */
+/* ========================= */
+.form-box {
+    background-color: #fff;
+    padding: 40px;
+    margin: auto;
+    max-width: 700px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.form-box h1 {
+    text-align: center;
+    color: #0077cc;
+    margin-bottom: 30px;
+}
+
+.form-box h2 {
+    color: #005fa3;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+/* ========================= */
+/* CAMPOS DO FORMULÁRIO */
+/* ========================= */
+form input, form select, form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+form textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+/* ========================= */
+/* GRUPO DE BOTÕES */
+/* ========================= */
+.form-buttons {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* ========================= */
+/* FEEDBACK VISUAL */
+/* ========================= */
+input:focus, select:focus, textarea:focus {
+    border-color: #0077cc;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0,119,204,0.3);
+}
+.lista-box {
+  width: 100%;
+  margin: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+
+/* ========================= */
+/* RESPONSIVIDADE */
+/* ========================= */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .left, .right {
+        flex: none;
+        width: 100%;
+        border-right: none;
+        padding: 20px;
+    }
+
+    .form-box {
+        padding: 20px;
+        max-width: 100%;
+    }
+
+    .form-buttons {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .header-bar {
+  background-color: #0077cc;
+  color: white;
+  padding: 15px 30px;
+  font-size: 24px;
+  font-weight: bold;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  text-align: center; /* centraliza o texto */
+}
+
+
+}

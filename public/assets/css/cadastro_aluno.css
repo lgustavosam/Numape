@@ -1,0 +1,310 @@
+/* ================================================= */
+/* CSS ESPECÍFICO PARA CADASTRO DE ALUNO */
+/* ================================================= */
+
+/* Corpo da página */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f4f8;
+}
+
+/* Container principal */
+.form_box.cadastro_aluno {
+    width: 100%;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background-color: #fff;
+    border-radius: 0;
+    box-shadow: none;
+    min-height: 100vh;
+}
+
+/* Cabeçalho da página */
+.cadastro_aluno .header_bar {
+    background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+    color: white;
+    padding: 25px;
+    text-align: center;
+    font-size: 32px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Título da seção */
+.cadastro_aluno .secao_titulo {
+    color: #2563eb;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 25px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #2563eb;
+}
+
+/* Conteúdo do formulário */
+.cadastro_aluno .form_content {
+    padding: 40px 60px;
+    background-color: #ffffff;
+}
+
+/* Grid de 3 colunas */
+.cadastro_aluno .form_grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+/* Cada coluna */
+.cadastro_aluno .form_column {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* Grupos de campos */
+.cadastro_aluno .form_group {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.cadastro_aluno .form_group label {
+    font-weight: 700;
+    color: #2563eb;
+    margin-bottom: 8px;
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Campos de entrada */
+.cadastro_aluno .form_group input,
+.cadastro_aluno .form_group select,
+.cadastro_aluno .form_group textarea {
+    padding: 14px;
+    border: 2px solid #3b82f6;
+    border-radius: 6px;
+    font-size: 15px;
+    width: 100%;
+    transition: all 0.3s;
+    background-color: #ffffff;
+}
+
+.cadastro_aluno .form_group input:focus,
+.cadastro_aluno .form_group select:focus,
+.cadastro_aluno .form_group textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+/* Textarea */
+.cadastro_aluno textarea {
+    resize: vertical;
+    min-height: 140px;
+    font-family: inherit;
+}
+
+/* Box de foto */
+.cadastro_aluno .foto_box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 3px solid #3b82f6;
+    padding: 40px 20px;
+    border-radius: 8px;
+    text-align: center;
+    background-color: #3b82f6;
+    min-height: 220px;
+    color: white;
+}
+
+.cadastro_aluno .foto_box label {
+    color: white;
+    font-weight: bold;
+    font-size: 28px;
+    margin-bottom: 0;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.cadastro_aluno .foto_box input[type="file"] {
+    margin-top: 15px;
+    border: none;
+    padding: 0;
+    color: white;
+}
+
+.cadastro_aluno .foto_box input[type="file"]::file-selector-button {
+    background-color: white;
+    color: #3b82f6;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.cadastro_aluno .foto_box input[type="file"]::file-selector-button:hover {
+    background-color: #f0f4f8;
+}
+
+/* Ações do formulário */
+.cadastro_aluno .form_actions {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 30px 60px;
+    background-color: #f8fafc;
+    border-top: 2px solid #e2e8f0;
+}
+
+/* Botões */
+.cadastro_aluno .btn {
+    padding: 16px 50px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 18px;
+    cursor: pointer;
+    transition: all 0.3s;
+    text-decoration: none;
+    display: inline-block;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.cadastro_aluno .btn_voltar {
+    background-color: #3b82f6;
+    color: white;
+    box-shadow: 0 4px 6px rgba(59, 130, 246, 0.3);
+}
+
+.cadastro_aluno .btn_voltar:hover {
+    background-color: #2563eb;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(59, 130, 246, 0.4);
+}
+
+.cadastro_aluno .btn_criar {
+    background-color: #3b82f6;
+    color: white;
+    box-shadow: 0 4px 6px rgba(59, 130, 246, 0.3);
+}
+
+.cadastro_aluno .btn_criar:hover {
+    background-color: #2563eb;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(59, 130, 246, 0.4);
+}
+
+/* Placeholder dos inputs */
+.cadastro_aluno input::placeholder,
+.cadastro_aluno textarea::placeholder {
+    color: #94a3b8;
+}
+
+/* Select - estilo personalizado */
+.cadastro_aluno select {
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%233b82f6' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    background-size: 20px;
+    padding-right: 40px;
+}
+
+/* ================================================= */
+/* RESPONSIVIDADE */
+/* ================================================= */
+
+/* Tablets grandes */
+@media (max-width: 1200px) {
+    .cadastro_aluno .form_grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+
+    .cadastro_aluno .form_content {
+        padding: 30px 40px;
+    }
+
+    .cadastro_aluno .form_actions {
+        padding: 20px 40px;
+    }
+}
+
+/* Tablets */
+@media (max-width: 768px) {
+    .cadastro_aluno .form_grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .cadastro_aluno .form_content {
+        padding: 20px;
+    }
+
+    .cadastro_aluno .form_actions {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .cadastro_aluno .btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    .cadastro_aluno .header_bar {
+        font-size: 24px;
+        padding: 20px;
+    }
+}
+
+/* Smartphones */
+@media (max-width: 480px) {
+    .cadastro_aluno .form_content {
+        padding: 15px;
+    }
+
+    .cadastro_aluno .header_bar {
+        font-size: 20px;
+        padding: 15px;
+    }
+
+    .cadastro_aluno .form_group label {
+        font-size: 13px;
+    }
+
+    .cadastro_aluno .btn {
+        padding: 14px 30px;
+        font-size: 16px;
+    }
+
+    /* Estilo do botão de acesso à Ficha de Saúde
+   Este botão aparece ao lado do título "Criar Conta para Aluno"
+   quando o aluno já está cadastrado. Ele tem fundo branco,
+   cantos arredondados e ícone azul com efeito hover. */
+
+.btn_ficha_saude {
+  display: inline-block;
+  margin-left: 10px;
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-size: 18px;
+  text-decoration: none;
+  color: #0077cc;
+  box-shadow: 0 0 4px rgba(0,0,0,0.1);
+  transition: background 0.3s;
+}
+
+.btn_ficha_saude:hover {
+  background-color: #f0f0f0;
+}
+}
